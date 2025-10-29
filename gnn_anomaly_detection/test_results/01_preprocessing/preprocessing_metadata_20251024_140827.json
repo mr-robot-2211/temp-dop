@@ -1,0 +1,9 @@
+{
+  "csv_files_processed": 3,
+  "time_series_shape": [
+    30,
+    5
+  ],
+  "context_vectors_created": true,
+  "processing_time": "00:02:15"
+}

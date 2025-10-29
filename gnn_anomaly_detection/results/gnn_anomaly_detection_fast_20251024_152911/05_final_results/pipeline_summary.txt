@@ -1,0 +1,14 @@
+
+GNN Anomaly Detection Pipeline - Final Results
+==================================================
+
+Timestamp: 2025-10-24T15:29:11.273822
+Status: initialized
+
+Pipeline Results:
+- STGNN Anomaly Rate: 5.4%
+- Context Anomaly Rate: 0.0%
+- Fusion Method: weighted
+
+Results Directory: results\gnn_anomaly_detection_fast_20251024_152911
+Check individual step directories for detailed results.

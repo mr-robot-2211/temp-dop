@@ -1,0 +1,7 @@
+{
+  "fusion_method": "weighted",
+  "fusion_parameters": {
+    "alpha": 0.6,
+    "method": "weighted"
+  }
+}

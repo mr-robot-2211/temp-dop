@@ -1,0 +1,117 @@
+{
+  "timestamp": "20251024_140827",
+  "step": "final_results",
+  "description": "Complete pipeline results and summary",
+  "pipeline_summary": {
+    "status": "completed",
+    "steps_completed": 3,
+    "total_steps": 5,
+    "execution_time": "00:05:30"
+  },
+  "all_steps": {
+    "preprocessing": {
+      "timestamp": "20251024_140827",
+      "step": "preprocessing",
+      "description": "Time-series and context vector extraction from CERT dataset",
+      "files_created": [
+        "test_results\\01_preprocessing\\time_series_features_20251024_140827.csv",
+        "test_results\\01_preprocessing\\context_vectors_20251024_140827.npz",
+        "test_results\\01_preprocessing\\preprocessing_metadata_20251024_140827.json"
+      ],
+      "statistics": {
+        "time_series": {
+          "shape": [
+            30,
+            5
+          ],
+          "columns": [
+            "user_id",
+            "timestamp",
+            "device_count",
+            "logon_count",
+            "http_count"
+          ],
+          "users": 3,
+          "time_range": "2023-01-01 00:00:00 to 2023-01-30 00:00:00"
+        },
+        "context_vectors": {
+          "shape": [
+            100,
+            64
+          ],
+          "augmented_pairs": [
+            100,
+            64
+          ]
+        }
+      }
+    },
+    "stgnn": {
+      "timestamp": "20251024_140827",
+      "step": "stgnn_training",
+      "description": "Spatio-Temporal Graph Neural Network training and anomaly detection",
+      "files_created": [
+        "test_results\\02_stgnn_training\\stgnn_model_20251024_140827.pt",
+        "test_results\\02_stgnn_training\\training_history_20251024_140827.json",
+        "test_results\\02_stgnn_training\\anomaly_scores_20251024_140827.npy",
+        "test_results\\02_stgnn_training\\anomaly_predictions_20251024_140827.npy",
+        "test_results\\02_stgnn_training\\graph_structure_20251024_140827.npz",
+        "test_results\\02_stgnn_training\\user_timestamp_info_20251024_140827.json"
+      ],
+      "statistics": {
+        "model_parameters": 2067,
+        "final_train_loss": 0.1,
+        "final_val_loss": 0.2,
+        "anomaly_rate": 0.5,
+        "num_anomalies": 25,
+        "total_samples": 50,
+        "score_statistics": {
+          "min": 0.01588317621838209,
+          "max": 0.9763122584566097,
+          "mean": 0.48974331899341,
+          "std": 0.2893326654324597
+        }
+      }
+    },
+    "fusion": {
+      "timestamp": "20251024_140827",
+      "step": "fusion",
+      "description": "Fusion of graph-based and context-based anomaly scores",
+      "files_created": [
+        "test_results\\05_fusion\\graph_scores_20251024_140827.npy",
+        "test_results\\05_fusion\\context_scores_20251024_140827.npy",
+        "test_results\\05_fusion\\fused_scores_20251024_140827.npy",
+        "test_results\\05_fusion\\fusion_info_20251024_140827.json"
+      ],
+      "statistics": {
+        "fusion_method": "weighted",
+        "fusion_parameters": {
+          "alpha": 0.6
+        },
+        "score_correlations": {
+          "graph_context": -0.14297638900939455,
+          "graph_fused": 0.8583375124233559,
+          "context_fused": 0.3850920975960829
+        },
+        "score_statistics": {
+          "graph": {
+            "min": 0.013641363037548149,
+            "max": 0.9644831593164254,
+            "mean": 0.4652762911670675
+          },
+          "context": {
+            "min": 0.0023320501698868012,
+            "max": 0.9104592052885471,
+            "mean": 0.44450394275620475
+          },
+          "fused": {
+            "min": 0.11627871770489387,
+            "max": 0.8324648084774775,
+            "mean": 0.45696735180272247
+          }
+        }
+      }
+    }
+  },
+  "files_created": []
+}

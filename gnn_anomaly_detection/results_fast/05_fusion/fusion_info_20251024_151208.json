@@ -1,0 +1,7 @@
+{
+  "method": "graph_only_fast",
+  "parameters": {
+    "reason": "fast_mode_no_context"
+  },
+  "performance_metrics": null
+}

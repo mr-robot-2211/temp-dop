@@ -1,0 +1,57 @@
+================================================================================
+           GNN ANOMALY DETECTION - QUICK DEMO GUIDE
+================================================================================
+
+WHAT THIS DOES:
+Detects anomalous user behavior using dual-branch GNN architecture
+combining graph neural networks with contrastive learning.
+
+HOW TO RUN (3 COMMANDS):
+------------------------------------------------------------------
+
+1. INSTALL (one-time):
+   pip install torch numpy pandas scikit-learn tqdm
+
+2. RUN FAST DEMO:
+   cd gnn_anomaly_detection
+   python main_fast.py
+
+3. VIEW RESULTS:
+   python view_results.py
+
+TIME: ~5 minutes
+
+================================================================================
+
+WHAT YOU'LL SEE:
+------------------------------------------------------------------
+1. Data preprocessing: Extracts features from CERT logs
+2. STGNN training: Trains graph neural network (2-3 epochs)
+3. Anomaly detection: Computes scores and flags suspicious users
+
+RESULTS LOCATION:
+------------------------------------------------------------------
+results_fast/
+  ├── 01_preprocessing/    # Feature extraction results
+  ├── 02_stgnn_training/  # Model training results
+  ├── 05_fusion/          # Combined anomaly scores
+  └── 06_final_results/   # Complete summary
+
+KEY OUTPUT:
+------------------------------------------------------------------
+- anomaly_scores.npy: Anomaly scores for each user (higher = more suspicious)
+- anomaly_predictions.npy: Binary predictions (1 = anomaly, 0 = normal)
+- Anomaly rate: Typically 5-10% of users flagged
+
+FOR COMPLETE PIPELINE (with contrastive learning branch):
+------------------------------------------------------------------
+   python main.py
+   (Takes 10-15 minutes, includes clustering and advanced fusion)
+
+TROUBLESHOOTING:
+------------------------------------------------------------------
+- No data error: Ensure data/cert1/ contains CSV files
+- CUDA error: Run on CPU or reduce batch size
+- Import error: Run: pip install -r requirements.txt
+
+================================================================================

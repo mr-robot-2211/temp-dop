@@ -1,0 +1,10 @@
+{
+  "status": "initialized",
+  "timestamp": "2025-10-24T15:29:11.273822",
+  "config": {
+    "data": "DataConfig(top_k_users=500, time_agg='D', window_size=10, horizon=1, use_complex_features=False, context_window_size=24, max_context_users=100, raw_data_dir='data/cert1', processed_data_dir='data/processed', extracted_data_dir='data/ExtractedData')",
+    "model": "ModelConfig(stgnn_hidden_dim=32, stgnn_num_layers=1, stgnn_dropout=0.1, batch_size=16, learning_rate=0.001, num_epochs=5, early_stopping_patience=5, window_size=10, horizon=1, contrastive_embedding_dim=128, contrastive_temperature=0.1, contrastive_batch_size=64, contrastive_epochs=10, n_clusters=100, clustering_random_state=42, save_models=True)",
+    "fusion": "FusionConfig(fusion_method='weighted', fusion_alpha=0.6, meta_learning_rate=0.001, meta_max_iter=1000, ensemble_methods=['weighted', 'meta'])",
+    "experiment": "ExperimentConfig(experiment_name='gnn_anomaly_detection_fast', results_dir='results', save_models=True, save_embeddings=True, anomaly_threshold_percentile=0.95, evaluation_metrics=['auc', 'precision', 'recall', 'f1'])"
+  }
+}

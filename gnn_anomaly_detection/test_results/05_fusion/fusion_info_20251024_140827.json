@@ -1,0 +1,7 @@
+{
+  "method": "weighted",
+  "parameters": {
+    "alpha": 0.6
+  },
+  "performance_metrics": null
+}

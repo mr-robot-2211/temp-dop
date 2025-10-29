@@ -1,0 +1,27 @@
+{
+  "timestamp": "20251024_140827",
+  "step": "stgnn_training",
+  "description": "Spatio-Temporal Graph Neural Network training and anomaly detection",
+  "files_created": [
+    "test_results\\02_stgnn_training\\stgnn_model_20251024_140827.pt",
+    "test_results\\02_stgnn_training\\training_history_20251024_140827.json",
+    "test_results\\02_stgnn_training\\anomaly_scores_20251024_140827.npy",
+    "test_results\\02_stgnn_training\\anomaly_predictions_20251024_140827.npy",
+    "test_results\\02_stgnn_training\\graph_structure_20251024_140827.npz",
+    "test_results\\02_stgnn_training\\user_timestamp_info_20251024_140827.json"
+  ],
+  "statistics": {
+    "model_parameters": 2067,
+    "final_train_loss": 0.1,
+    "final_val_loss": 0.2,
+    "anomaly_rate": 0.5,
+    "num_anomalies": 25,
+    "total_samples": 50,
+    "score_statistics": {
+      "min": 0.01588317621838209,
+      "max": 0.9763122584566097,
+      "mean": 0.48974331899341,
+      "std": 0.2893326654324597
+    }
+  }
+}

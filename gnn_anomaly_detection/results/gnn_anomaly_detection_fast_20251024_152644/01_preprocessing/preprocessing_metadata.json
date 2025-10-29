@@ -1,0 +1,11 @@
+{
+  "num_csv_files": 21,
+  "time_series_shape": [
+    915247,
+    4
+  ],
+  "context_vectors_created": false,
+  "processing_mode": "basic",
+  "top_k_users": 500,
+  "time_agg": "D"
+}

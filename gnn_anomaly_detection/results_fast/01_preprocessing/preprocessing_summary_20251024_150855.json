@@ -1,0 +1,36 @@
+{
+  "timestamp": "20251024_150855",
+  "step": "preprocessing",
+  "description": "Time-series and context vector extraction from CERT dataset",
+  "files_created": [
+    "results_fast\\01_preprocessing\\time_series_features_20251024_150855.csv",
+    "results_fast\\01_preprocessing\\context_vectors_20251024_150855.npz",
+    "results_fast\\01_preprocessing\\preprocessing_metadata_20251024_150855.json"
+  ],
+  "statistics": {
+    "time_series": {
+      "shape": [
+        860743,
+        4
+      ],
+      "columns": [
+        "user_id",
+        "timestamp",
+        "device_count",
+        "logon_count"
+      ],
+      "users": 1000,
+      "time_range": "2010-01-04 00:00:00 to 2011-05-14 06:00:00"
+    },
+    "context_vectors": {
+      "shape": [
+        7094,
+        6
+      ],
+      "augmented_pairs": [
+        7094,
+        6
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model_parameters": 23554,
+  "final_train_loss": 49.00241017341614,
+  "final_val_loss": 10.662693500518799,
+  "anomaly_rate": 0.05405405405405406,
+  "num_anomalies": 4,
+  "total_samples": 74
+}

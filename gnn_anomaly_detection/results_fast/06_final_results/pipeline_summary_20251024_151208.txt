@@ -1,0 +1,16 @@
+GNN Anomaly Detection Pipeline - Final Results
+==================================================
+
+Timestamp: 20251024_151208
+Pipeline Status: completed
+
+Steps Completed:
+- preprocessing: Time-series and context vector extraction from CERT dataset
+  Files: 3
+- stgnn: Spatio-Temporal Graph Neural Network training and anomaly detection
+  Files: 6
+- fusion: Fusion of graph-based and context-based anomaly scores
+  Files: 4
+
+Results Directory: results_fast
+Check individual step directories for detailed results.

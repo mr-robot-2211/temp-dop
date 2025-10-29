@@ -1,0 +1,39 @@
+{
+  "timestamp": "20251024_140827",
+  "step": "fusion",
+  "description": "Fusion of graph-based and context-based anomaly scores",
+  "files_created": [
+    "test_results\\05_fusion\\graph_scores_20251024_140827.npy",
+    "test_results\\05_fusion\\context_scores_20251024_140827.npy",
+    "test_results\\05_fusion\\fused_scores_20251024_140827.npy",
+    "test_results\\05_fusion\\fusion_info_20251024_140827.json"
+  ],
+  "statistics": {
+    "fusion_method": "weighted",
+    "fusion_parameters": {
+      "alpha": 0.6
+    },
+    "score_correlations": {
+      "graph_context": -0.14297638900939455,
+      "graph_fused": 0.8583375124233559,
+      "context_fused": 0.3850920975960829
+    },
+    "score_statistics": {
+      "graph": {
+        "min": 0.013641363037548149,
+        "max": 0.9644831593164254,
+        "mean": 0.4652762911670675
+      },
+      "context": {
+        "min": 0.0023320501698868012,
+        "max": 0.9104592052885471,
+        "mean": 0.44450394275620475
+      },
+      "fused": {
+        "min": 0.11627871770489387,
+        "max": 0.8324648084774775,
+        "mean": 0.45696735180272247
+      }
+    }
+  }
+}
